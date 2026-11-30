@@ -2,9 +2,4 @@
   "name": "gagan-handral-portfolio",
   "version": "1.0.0",
   "description": "Gagan Handral Portfolio",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js",
-    "serve": "node server.js"
-  }
 }
